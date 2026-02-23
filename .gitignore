@@ -1,0 +1,6 @@
+# Project notes (local only)
+CLAUDE.md
+
+# Worker secrets & local state
+worker/.dev.vars
+.wrangler/
